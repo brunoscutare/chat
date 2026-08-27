@@ -135,8 +135,8 @@ export default function ChatApp() {
           keyboardShouldPersistTaps="handled"
           showsVerticalScrollIndicator={false}
         >
-          <View style={styles.logoCircle}><Text style={styles.logoText}>C</Text></View>
-          <Text style={styles.welcomeTitle}>Chat ao vivo</Text>
+          <View style={styles.logoCircle}><Text style={styles.logoText}>Z</Text></View>
+          <Text style={styles.welcomeTitle}>zapzap</Text>
           <Text style={styles.welcomeDescription}>
             Entre na sala geral e converse com todos em tempo real.
           </Text>
